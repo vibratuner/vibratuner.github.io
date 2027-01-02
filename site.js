@@ -4514,19 +4514,26 @@
       loading: false,
       mode: 'loop', // loop | repeat_one | shuffle
       seeking: false,
-      volume: 0.85,
+      volume: 0.75,
       muted: false,
       playReqId: 0
     };
 
     try {
-      const savedVol = Number(localStorage.getItem('vt_cat_vol'));
-      if (Number.isFinite(savedVol) && savedVol >= 0 && savedVol <= 1) cp.volume = savedVol;
+      const rawVol = localStorage.getItem('vt_cat_vol');
+      if (rawVol !== null && rawVol !== '') {
+        const savedVol = Number(rawVol);
+        if (Number.isFinite(savedVol) && savedVol >= 0 && savedVol <= 1) {
+          cp.volume = savedVol;
+          cp.muted = savedVol === 0;
+        }
+      }
     } catch (_) {}
 
     const media = new Audio();
     media.preload = 'metadata';
     media.volume = cp.volume;
+    media.muted = cp.muted;
 
     let toastTimer = null;
     const toastEl = document.createElement('div');
@@ -5033,7 +5040,7 @@
         cardMap.get(cp.slug)?.card.scrollIntoView({ behavior: reducedMotion.matches ? 'auto' : 'smooth', block: 'center' });
       } else if (act === 'mute') {
         cp.muted = !cp.muted;
-        if (!cp.muted && cp.volume === 0) cp.volume = 0.7;
+        if (!cp.muted && cp.volume === 0) cp.volume = 0.75;
         media.muted = cp.muted;
         media.volume = cp.volume;
         syncUI();
