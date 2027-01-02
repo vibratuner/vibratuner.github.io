@@ -1,0 +1,79 @@
+name: GitHub Pages
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Assemble public files
+        # Keep public screenshots out of Git. Each AVIF is split across two
+        # github-pages environment variables to stay under the limit per value.
+        env:
+          EQUALIZER: ${{ vars.VT_EQUALIZER_1 }}${{ vars.VT_EQUALIZER_2 }}
+          MICRO: ${{ vars.VT_MICRO_1 }}${{ vars.VT_MICRO_2 }}
+          GENERATOR: ${{ vars.VT_GENERATOR_1 }}${{ vars.VT_GENERATOR_2 }}
+          SCHEDULE: ${{ vars.VT_SCHEDULE_1 }}${{ vars.VT_SCHEDULE_2 }}
+          COLLECTION: ${{ vars.VT_COLLECTION_1 }}${{ vars.VT_COLLECTION_2 }}
+          PLAYLISTS: ${{ vars.VT_PLAYLISTS_1 }}${{ vars.VT_PLAYLISTS_2 }}
+          SCHEDULE_EN: ${{ vars.VT_SCHEDULE_EN_1 }}${{ vars.VT_SCHEDULE_EN_2 }}
+          EQUALIZER_EN: ${{ vars.VT_EQUALIZER_EN_1 }}${{ vars.VT_EQUALIZER_EN_2 }}
+        run: |
+          set -eu
+          mkdir public
+          cp index.html site.js style.css icon.svg favicon-48.png icon-192.png icon-512.png apple-touch-icon.png robots.txt sitemap.xml googleefa36962638e23b4.html .nojekyll public/
+          cp -R en sounds fonts icons audio public/
+          pip install --quiet --only-binary=:all: Pillow==11.3.0
+          python - <<'PY'
+          import base64, hashlib, os
+          from pathlib import Path
+          from PIL import Image
+          checksums = {
+              'equalizer': 'f74b163b20c60bb78b02365f4d3316234a695ab8b4ae5b09f7138e543ac1d5fe',
+              'micro': '0006678fd448f52eac5301b17c7ff9651646dac3ed1c8a7d6dac2781210f7b7c',
+              'generator': '44d42bcc155424d7a97cd897edf9be2e945c6c119d7fc1efa61f4817be445ec3',
+              'schedule': '69b01df6dc3e81a287af4961bf3e2812c8c2f6872dc998fddb846bb854ff3429',
+              'collection': 'c66115f84bbb693107fdf8e61ac8ab0297473892c9c44d3b684e46eede387ce2',
+              'playlists': '0d1fe5992bf9fbbe2e107a5edae2d0607074095bf3898a0fe0458e682bce986f',
+              'schedule-en': '0097201f5a676bbb0cf8e8f7fbf44983d590a4e163c45ab4037075f66bfef125',
+              'equalizer-en': '7b622a79b8b0dc91a901e35f168d060f0b5515bef9637a11ac15edb1e6e4d23f',
+          }
+          folder = Path('public/screens')
+          folder.mkdir()
+          share = Image.new('RGB', (1200, 630))
+          for index, (name, checksum) in enumerate(checksums.items()):
+              data = base64.b64decode(os.environ[name.upper().replace('-', '_')], validate=True)
+              if hashlib.sha256(data).hexdigest() != checksum:
+                  raise ValueError(f'Missing or incorrect screenshot: {name}')
+              path = folder / f'{name}.avif'
+              path.write_bytes(data)
+              image = Image.open(path).convert('RGB')
+              image.save(path.with_suffix('.webp'), quality=91)
+              if index < 3:
+                  panel = image.resize((400, 880), Image.Resampling.LANCZOS)
+                  share.paste(panel.crop((0, 55, 400, 685)), (index * 400, 0))
+          share.save('public/share.jpg', quality=90)
+          PY
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: public
+          retention-days: 1
+      - id: deploy
+        uses: actions/deploy-pages@v4

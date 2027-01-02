@@ -1,0 +1,495 @@
+<!doctype html>
+<html lang="en" data-type="software">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>VibraTuner — vibration speaker player for Android</title>
+<meta name="description" content="Schedule sound on a vibration speaker or Bluetooth speaker. Built-in catalog of 34 playlists, bass equalizer, microsounds, and tone generator. Download the free APK for Android 9 and newer.">
+<meta name="theme-color" content="#111110">
+<link rel="canonical" href="https://vibratuner.github.io/en/">
+<link rel="alternate" hreflang="ru" href="https://vibratuner.github.io/">
+<link rel="alternate" hreflang="en" href="https://vibratuner.github.io/en/">
+<link rel="alternate" hreflang="x-default" href="https://vibratuner.github.io/">
+<link rel="icon" type="image/svg+xml" href="/icon.svg">
+<link rel="icon" type="image/png" sizes="48x48" href="/favicon-48.png">
+<link rel="icon" type="image/png" sizes="192x192" href="/icon-192.png">
+<link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="en_US">
+<meta property="og:locale:alternate" content="ru_RU">
+<meta property="og:site_name" content="VibraTuner">
+<meta property="og:title" content="VibraTuner — vibration speaker player for Android">
+<meta property="og:description" content="Schedule sound on a vibration speaker or Bluetooth speaker. VibraTuner starts and stops the track on its own. Download the free APK for Android 9 and newer.">
+<meta property="og:url" content="https://vibratuner.github.io/en/">
+<meta property="og:image" content="https://vibratuner.github.io/share.jpg?v=2">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="VibraTuner for Android. Equalizer, microsounds, and generator">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preload" href="/fonts/onest-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/roboto-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/style.css?v=14">
+<script defer src="/site.js?v=13"></script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "MobileApplication",
+      "name": "VibraTuner",
+      "operatingSystem": "Android 9+",
+      "applicationCategory": "MultimediaApplication",
+      "url": "https://vibratuner.github.io/en/",
+      "description": "Free vibration speaker and Bluetooth player for Android. Schedule bass, music, and sounds for noisy neighbors, boost low frequencies, and browse 34 built-in playlists.",
+      "inLanguage": "en",
+      "isAccessibleForFree": true,
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      },
+      "downloadUrl": "https://github.com/anichivo/VibraTuner/releases/latest/download/VibraTuner.apk",
+      "image": "https://vibratuner.github.io/icon-512.png",
+      "screenshot": [
+        "https://vibratuner.github.io/screens/equalizer-en.webp",
+        "https://vibratuner.github.io/screens/schedule-en.webp",
+        "https://vibratuner.github.io/screens/micro.webp",
+        "https://vibratuner.github.io/screens/generator.webp",
+        "https://vibratuner.github.io/screens/collection.webp",
+        "https://vibratuner.github.io/screens/playlists.webp"
+      ],
+      "author": {
+        "@type": "Person",
+        "name": "anichivo",
+        "url": "https://github.com/anichivo"
+      },
+      "sameAs": [
+        "https://github.com/anichivo/VibraTuner",
+        "https://t.me/VibraTuner"
+      ],
+      "featureList": [
+        "Scheduled sessions",
+        "Only with your speaker",
+        "Loop playback",
+        "Microsounds and quiet hours",
+        "Built-in sound catalog and your own tracks",
+        "Audio from YouTube",
+        "Low-frequency sound generator",
+        "Equalizer and bass boost",
+        "Echo",
+        "Intermittent music"
+      ]
+    },
+    {
+      "@type": "SoftwareSourceCode",
+      "name": "VibraTuner",
+      "codeRepository": "https://github.com/anichivo/VibraTuner",
+      "programmingLanguage": "Kotlin",
+      "url": "https://github.com/anichivo/VibraTuner"
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Which vibration speaker will work?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Any vibration speaker will work, whether it's a cheap puck speaker or an ADIN. VibraTuner works with a regular speaker too, but I don't recommend using one. Neighbors who aren't bothering anyone could hear it too."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does the app work without internet?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. In the app, you can download any playlist or individual tracks to play them offline."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What happens if the speaker is disconnected?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "If you enable Only with selected speaker, the app will skip the session or microsound. Without this setting, sound may play through your phone."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Why does my phone's volume change?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "By default, the app temporarily changes Android's volume. You can turn this off in Settings."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "I created a session, but it didn't start. Why?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "In VibraTuner Settings, open Background reliability check. Check the Exact alarms permission and battery restrictions. Make sure the track is available and the selected speaker is connected."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is it free? Does the app collect my data?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The app is completely free and collects no data whatsoever. The source code is open."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How do I download sounds from YouTube?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Install the plugin and enable it in VibraTuner Settings under YouTube downloads (beta). In My Collection, tap + Add and choose Download from YouTube. Paste the video link, tap Get info, then Download. Only the audio will be saved to your collection."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is there an iPhone version?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The app is available on Android only—there is no way to make an iPhone version :("
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How do I contact the developer?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Message me on Telegram t.me/VibraTuner?direct. Always happy to receive praise, suggestions, and bug reports."
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body id="top">
+<a href="#main" class="skip">Skip to content</a>
+<svg class="sprites" aria-hidden="true" width="0" height="0" xmlns="http://www.w3.org/2000/svg">
+  <symbol id="i-down" viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 15v4a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-4"/></symbol>
+  <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M12 4v16m-6-6 6 6 6-6"/></symbol>
+  <symbol id="i-out" viewBox="0 0 24 24"><path d="M6 18 18 6M7 6h11v11"/></symbol>
+  <symbol id="i-check" viewBox="0 0 24 24"><path d="M4 12.5 9.5 18 20 6"/></symbol>
+  <symbol id="i-zoom" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="7.5"/><path d="m16 16 5 5M7.5 10.5h6m-3-3v6"/></symbol>
+  <symbol id="i-close" viewBox="0 0 24 24"><path d="M6 6l12 12M6 18 18 6"/></symbol>
+  <symbol id="i-next" viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"/></symbol>
+  <symbol id="i-prev" viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></symbol>
+  <symbol id="i-menu" viewBox="0 0 24 24"><path d="M3 7h18M3 17h18"/></symbol>
+  <symbol id="i-plus" viewBox="0 0 24 24"><path d="M4 12h16M12 4v16"/></symbol>
+  <symbol id="i-up" viewBox="0 0 24 24"><path d="M12 20V4M5 11l7-7 7 7"/></symbol>
+  <symbol id="i-tap" viewBox="0 0 24 24"><path d="M5 10a6 6 0 1 1 11-3M9 14V7a1.6 1.6 0 0 1 3.2 0v5-2a1.6 1.6 0 0 1 3.2 0v2-1a1.6 1.6 0 0 1 3.2 0v2a1.5 1.5 0 0 1 3 0v2.5c0 4.2-2.5 7-6.5 7h-1.7c-2.4 0-3.6-.9-5.1-2.5L4 15.2a1.8 1.8 0 0 1 2.4-2.6L9 14.5Z"/></symbol>
+</svg>
+<header class="nav">
+  <div class="wrap bar">
+    <a class="brand" href="#top" translate="no"><img src="/icon.svg" width="40" height="40" alt="">VibraTuner</a>
+    <nav aria-label="Site sections" id="links">
+      <a href="#features">Features</a>
+      <a href="/en/sounds/">Sound Catalog</a>
+      <a href="#demo">Demo</a>
+      <a href="#install">Install</a>
+      <a href="#faq">FAQ</a>
+    </nav>
+    <div class="nav-tools">
+      <div class="lang-switch" role="group" aria-label="Site language">
+        <a href="/" lang="ru">RU</a>
+        <a href="/en/" aria-current="page" lang="en">EN</a>
+      </div>
+      <a class="source" href="https://github.com/anichivo/VibraTuner" rel="noopener" aria-label="Source code on GitHub"><svg class="i github" aria-hidden="true" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M12 .3a12 12 0 0 0-3.79 23.39c.6.11.82-.26.82-.58v-2.23c-3.34.73-4.04-1.61-4.04-1.61-.55-1.39-1.33-1.76-1.33-1.76-1.09-.75.08-.73.08-.73 1.21.09 1.84 1.24 1.84 1.24 1.07 1.84 2.81 1.31 3.5 1 .11-.78.42-1.31.76-1.61-2.66-.3-5.46-1.33-5.46-5.93 0-1.31.47-2.39 1.24-3.23-.12-.3-.54-1.52.12-3.18 0 0 1.01-.32 3.3 1.23a11.5 11.5 0 0 1 6 0c2.29-1.55 3.3-1.23 3.3-1.23.66 1.66.24 2.88.12 3.18a4.65 4.65 0 0 1 1.24 3.23c0 4.61-2.8 5.62-5.47 5.92.43.37.81 1.1.81 2.22v3.49c0 .32.22.7.83.58A12 12 0 0 0 12 .3Z"/></svg>GitHub<svg aria-hidden="true" class="i out"><use href="#i-out"/></svg></a>
+    </div>
+    <button type="button" class="toggle" aria-label="Menu" aria-controls="links" aria-expanded="false" hidden><svg aria-hidden="true" class="i menu"><use href="#i-menu"/></svg><svg aria-hidden="true" class="i close"><use href="#i-close"/></svg></button>
+  </div>
+</header>
+<main id="main">
+  <section class="hero" aria-labelledby="title">
+    <div class="wrap intro">
+      <div class="copy">
+        <div class="platform"><svg class="i" aria-hidden="true" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" fill-rule="evenodd" d="M1 18a11 11 0 0 1 22 0Zm5-4a1 1 0 1 0 2 0 1 1 0 0 0-2 0Zm10 0a1 1 0 1 0 2 0 1 1 0 0 0-2 0Z"/><path d="m7 9-2.5-4M17 9l2.5-4"/></svg>Android 9+</div>
+        <h1 id="title">Player for a <span>vibration speaker</span></h1>
+        <p class="lead">Re-educating noisy neighbors? Me too. So I built an app to make the re-education process more effective.</p>
+        <div class="actions">
+          <a class="btn" href="https://github.com/anichivo/VibraTuner/releases/latest/download/VibraTuner.apk"><svg aria-hidden="true" class="i down"><use href="#i-down"/></svg><em>Download APK</em><span>9.8 MB</span></a>
+          <a href="#install"><em>How to install</em><svg aria-hidden="true" class="i arrow"><use href="#i-arrow"/></svg></a>
+        </div>
+        <ul class="free"><li><svg aria-hidden="true" class="i check"><use href="#i-check"/></svg><em>Free</em></li><li><svg aria-hidden="true" class="i check"><use href="#i-check"/></svg><em>No ads</em></li><li><svg aria-hidden="true" class="i check"><use href="#i-check"/></svg><em>Open source</em></li></ul>
+      </div>
+      <a class="showcase" href="#demo">
+        <svg class="wave" aria-hidden="true" viewBox="0 0 960 480" preserveAspectRatio="none">
+          <defs>
+            <linearGradient id="signal">
+              <stop stop-color="#f78255" stop-opacity="0"/>
+              <stop offset=".22" stop-color="#ff9258"/>
+              <stop offset=".49" stop-color="#e45728"/>
+              <stop offset=".71" stop-color="#ffac78"/>
+              <stop offset=".88" stop-color="#ff7239"/>
+              <stop offset="1" stop-color="#ff763c" stop-opacity="0"/>
+            </linearGradient>
+          </defs>
+        </svg>
+        <picture class="handset schedule" data-screen="schedule">
+          <source type="image/avif" srcset="/screens/schedule-en.avif">
+          <img src="/screens/schedule-en.webp" width="948" height="2085" alt="">
+        </picture>
+        <picture class="handset equalizer" data-screen="equalizer">
+          <source type="image/avif" srcset="/screens/equalizer-en.avif">
+          <img src="/screens/equalizer-en.webp" width="948" height="2085" alt="" fetchpriority="high">
+        </picture>
+        <span class="demo-link"><svg class="i" aria-hidden="true"><use href="#i-tap"/></svg><em>Interactive demo</em><svg class="i arrow" aria-hidden="true"><use href="#i-arrow"/></svg></span>
+      </a>
+    </div>
+  </section>
+  <section class="block wrap" id="features" aria-labelledby="feature-title">
+    <h2 id="feature-title">What VibraTuner can do</h2>
+    <section class="group">
+      <div class="theme">
+        <h3>When and where to turn on sound</h3>
+        <div class="illustration" aria-hidden="true"><div class="week"><b>10:00 <span>—</span> 12:00</b><div><span>Mo</span><span>Tu</span><span>We</span><span>Th</span><span>Fr</span><span>Sa</span><span>Su</span></div></div></div>
+      </div>
+      <div class="items">
+        <a class="info" href="#schedule">
+          <svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M21.5 12a9.5 9.5 0 1 1-19 0 9.5 9.5 0 1 1 19 0ZM12 6.5V12l4 2.5"/></svg>
+          <div><h4>Scheduled sessions</h4><p>Schedule a single session or repeat it on selected days of the week. The music stops on a timer.</p></div>
+          <svg aria-hidden="true" class="i next"><use href="#i-next"/></svg>
+        </a>
+        <a class="info" href="#bluetooth">
+          <svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 6l13 12-6 4V2l6 4L5 18"/></svg>
+          <div><h4>Only with your speaker</h4><p>Sound will not play on your phone if the vibration speaker is not connected.</p></div>
+          <svg aria-hidden="true" class="i next"><use href="#i-next"/></svg>
+        </a>
+        <a class="info" href="#repeat">
+          <svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11V9a4 4 0 0 1 4-4h13m-3-3 3 3-3 3m4 5v2a4 4 0 0 1-4 4H4m3 3-3-3 3-3"/></svg>
+          <div><h4>Loop playback</h4><p>You decide how long the music plays. A track or playlist loops until the session ends, even for all 24 hours.</p></div>
+          <svg aria-hidden="true" class="i next"><use href="#i-next"/></svg>
+        </a>
+      </div>
+    </section>
+    <section class="group">
+      <div class="theme">
+        <h3>What to play</h3>
+        <div class="illustration" aria-hidden="true"><svg viewBox="0 0 280 74" class="samples"><path d="M2 37H278"/><path d="M5 34v6m9-11v16m9-25v34m9-43v52m9-38v24m9-20v16m9-27v38m9-50v62m9-44v26m9-20v14m9-10v6m9-8v10m9-14v18m9-24v30m9-38v46m9-36v26m9-34v42m9-54v66m9-56v46m9-38v30m9-20v10m9-13v16m9-27v38m9-46v54m9-43v32m9-24v16m9-19v22m9-27v32m9-22v12m9-9v6m9-5v4"/></svg></div>
+      </div>
+      <div class="items">
+        <a class="info" href="#micro">
+          <svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 10v4m4.5-8v12M12 3v18m4.5-14v10M21 10v4"/></svg>
+          <div><h4>Microsounds and quiet hours</h4><p>Short sounds, like footsteps or knocking, repeat at random intervals. You can turn them off for the night.</p></div>
+          <svg aria-hidden="true" class="i next"><use href="#i-next"/></svg>
+        </a>
+        <a class="info" href="#playlist">
+          <svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5h13M3 10h10M3 15h7M17 17V9l4-1M17 17a3 3 0 1 1-6 0 3 3 0 1 1 6 0"/></svg>
+          <div><h4>Built-in catalog and your own sounds</h4><p>34 ready-made playlists with bass, music, and vibration speaker sounds—or add audio files from your device storage.</p></div>
+          <svg aria-hidden="true" class="i next"><use href="#i-next"/></svg>
+        </a>
+        <a class="info" href="#youtube">
+          <svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M21.5 8a3 3 0 0 0-2.6-2.7C15 4.9 9 4.9 5.1 5.3A3 3 0 0 0 2.5 8a34 34 0 0 0 0 8 3 3 0 0 0 2.6 2.7c3.9.4 9.9.4 13.8 0a3 3 0 0 0 2.6-2.7 34 34 0 0 0 0-8ZM10 9l5 3-5 3Z"/></svg>
+          <div><h4>Audio from YouTube <small>beta</small></h4><p>Save audio from a video by link. Downloading requires a separate plugin.</p></div>
+          <svg aria-hidden="true" class="i next"><use href="#i-next"/></svg>
+        </a>
+      </div>
+    </section>
+    <section class="group">
+      <div class="theme">
+        <h3>How to shape the sound</h3>
+        <div class="illustration" aria-hidden="true"><div class="sliders"><span></span><span></span><span></span></div></div>
+      </div>
+      <div class="items">
+        <a class="info" href="#generator">
+          <svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M2 12c1.7 0 2.5-7 5-7s3.2 14 6 14 3.5-14 6-14c1.6 0 2.2 5 3 7"/></svg>
+          <div><h4>Sound generator</h4><p>Create a low tone, rhythm, or white noise right on your phone.</p></div>
+          <svg aria-hidden="true" class="i next"><use href="#i-next"/></svg>
+        </a>
+        <a class="info" href="#equalizer">
+          <svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 3v9m0 5v4M12 3v3m0 5v10m7-18v11m0 5v2M2.5 14.5a2.5 2.5 0 1 0 5 0 2.5 2.5 0 1 0-5 0Zm7-6a2.5 2.5 0 1 0 5 0 2.5 2.5 0 1 0-5 0Zm7 8a2.5 2.5 0 1 0 5 0 2.5 2.5 0 1 0-5 0Z"/></svg>
+          <div><h4>Equalizer</h4><p>Cut the highs, boost the bass, push up the volume, or speed up the track.</p></div>
+          <svg aria-hidden="true" class="i next"><use href="#i-next"/></svg>
+        </a>
+        <a class="info" href="#echo">
+          <svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 10a3 3 0 0 1 0 4m4-7a7 7 0 0 1 0 10m4-13a11 11 0 0 1 0 16m5-18a15 15 0 0 1 0 20"/></svg>
+          <div><h4>Echo</h4><p>Tracks are doubled with a short delay. Echo makes the music more annoying, which makes re-educating noisy neighbors more effective.</p></div>
+          <svg aria-hidden="true" class="i next"><use href="#i-next"/></svg>
+        </a>
+        <a class="info" href="#pause">
+          <svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5h4v14H5zM15 5h4v14h-4z"/></svg>
+          <div><h4>Intermittent music</h4><p>2 hours of intermittent music wear people down harder than 2 hours of continuous music.</p></div>
+          <svg aria-hidden="true" class="i next"><use href="#i-next"/></svg>
+        </a>
+      </div>
+    </section>
+  </section>
+  <section id="demo" aria-labelledby="demo-title">
+    <div class="wrap demo-layout">
+      <div class="demo-head">
+        <h2 id="demo-title">Explore the interface</h2>
+        <p class="demo-subtitle">This is a demo — tap the screen, explore the features and sections</p>
+        <p class="demo-hint">this is a demo, not a web version. All VibraTuner features are available in the Android app.</p>
+      </div>
+      <div class="demo-stage">
+        <div class="device-frame">
+          <div class="device-buttons" aria-hidden="true">
+            <span class="hw-vol-up"></span>
+            <span class="hw-vol-down"></span>
+            <span class="hw-power"></span>
+          </div>
+          <div class="device-bezel">
+            <div class="device-screen">
+              <div class="android-status" aria-hidden="true">
+                <span class="status-time" id="demo-clock">15:36</span>
+                <span class="camera-hole"></span>
+                <span class="status-icons">
+                  <span class="status-bt" id="demo-status-bt" title="Bluetooth connected"><svg viewBox="0 0 24 24" class="st-svg" fill="currentColor"><path d="M17.71 7.71 12 2h-1v7.59L6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 11 14.41V22h1l5.71-5.71-4.3-4.29 4.3-4.29zM13 5.83l1.88 1.88L13 9.59V5.83zm1.88 10.46L13 18.17v-3.76l1.88 1.88z"/></svg></span>
+                  <svg viewBox="0 0 24 24" class="st-svg" fill="currentColor"><path d="M1 9l2 2c4.97-4.97 13.03-4.97 18 0l2-2C16.93 2.93 7.08 2.93 1 9zm8 8 3 3 3-3a4.237 4.237 0 0 0-6 0zm-4-4 2 2a7.074 7.074 0 0 1 10 0l2-2C15.14 9.14 8.87 9.14 5 13z"/></svg>
+                  <svg viewBox="0 0 24 24" class="st-svg" fill="currentColor"><path d="M2 22h20V2z"/></svg>
+                  <span class="st-bat">60</span>
+                </span>
+              </div>
+              <div class="app-root" id="vt-app" role="application" aria-label="VibraTuner app demo">
+                <noscript>
+                  <div class="app-noscript">Enable JavaScript to open the interactive VibraTuner demo.</div>
+                </noscript>
+              </div>
+              <div class="android-nav-pill" aria-hidden="true"><span></span></div>
+            </div>
+          </div>
+        </div>
+        <button class="demo-launch" type="button" aria-haspopup="dialog" aria-controls="demo-dialog" hidden>
+          <span class="demo-link"><svg class="i" aria-hidden="true" viewBox="0 0 24 24"><path d="M8 4H4v4m12-4h4v4M4 16v4h4m8 0h4v-4"/></svg><em>Interactive demo</em></span>
+        </button>
+      </div>
+    </div>
+  </section>
+  <section class="wrap block" id="devices" aria-labelledby="devices-title">
+    <h2 id="devices-title">Two ways to use VibraTuner</h2>
+    <div class="devices">
+      <article class="recommended">
+        <h3><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 10 12 3l9 7v10a1 1 0 0 1-1 1h-5v-8H9v8H4a1 1 0 0 1-1-1Z"/></svg><span><small>Option A · Recommended</small><em>Old phone at home</em></span></h3>
+        <p>Install the app on an old Android phone, set up the schedule once, and from then on the re-education process runs without your involvement—all you have to do is keep an eye on the phone's battery level.</p>
+      </article>
+      <article>
+        <h3><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><rect x="5.5" y="2" width="13" height="20" rx="3"/><path d="M11 18.5h2"/></svg><span><small>Option B</small><em>Main phone</em></span></h3>
+        <p>On your main phone, VibraTuner simply makes re-educating noisy neighbors more convenient. Playlists, schedules, equalizer, and playback modes are all in one place.</p>
+      </article>
+    </div>
+  </section>
+  <section class="block" id="install" aria-labelledby="install-title">
+    <div class="wrap split">
+      <div>
+        <h2 id="install-title">Installation</h2>
+        <p>VibraTuner for Android 9 and newer</p>
+        <a class="btn" href="https://github.com/anichivo/VibraTuner/releases/latest/download/VibraTuner.apk"><svg aria-hidden="true" class="i down"><use href="#i-down"/></svg><em>Download APK</em><span>9.8 MB</span></a>
+        <div id="plugin">
+          <h3>Need audio from YouTube?</h3>
+          <p>The app can download audio from any YouTube video and add it straight into the app.</p>
+          <p>This feature requires installing a plugin. If you don't need downloads, you don't have to install it.</p>
+          <a href="https://github.com/anichivo/VibraTuner/releases/latest/download/VibraTuner-YouTube.apk"><svg aria-hidden="true" class="i down"><use href="#i-down"/></svg><em>Download YouTube plugin</em> <span>98.6 MB</span></a>
+        </div>
+      </div>
+      <ol>
+        <li><h3>Install the app</h3><p>Open VibraTuner.apk on your phone. If Android asks, allow installation from this source and tap "Install".</p></li>
+        <li><h3>Connect your vibration speaker</h3><p>Pair it with your phone over Bluetooth. In the "Sounds" section, pick a track from the catalog or add your own file.</p></li>
+        <li><h3>Schedule your first session</h3><p>In "Schedule", tap "Add session". Pick a sound, start time, and duration. Save the session.</p></li>
+      </ol>
+    </div>
+  </section>
+  <section id="faq" class="wrap block split" aria-labelledby="faq-title">
+    <h2 id="faq-title">Frequently asked questions</h2>
+    <div>
+      <details><summary><em>Which vibration speaker will work?</em><svg aria-hidden="true" class="i plus"><use href="#i-plus"/></svg></summary><p>Any vibration speaker will work, whether it's a cheap "puck" speaker or an ADIN. VibraTuner works with a regular speaker too, but I don't recommend using one. Neighbors who aren't bothering anyone could hear it too.</p></details>
+      <details><summary><em>Does the app work without internet?</em><svg aria-hidden="true" class="i plus"><use href="#i-plus"/></svg></summary><p>Yes. In the app, you can download any playlist or individual tracks to play them offline.</p></details>
+      <details><summary><em>What happens if the speaker is disconnected?</em><svg aria-hidden="true" class="i plus"><use href="#i-plus"/></svg></summary><p>If you enable "Only with selected speaker", the app will skip the session or microsound. Without this setting, sound may play through your phone.</p></details>
+      <details><summary><em>Why does my phone's volume change?</em><svg aria-hidden="true" class="i plus"><use href="#i-plus"/></svg></summary><p>By default, the app temporarily changes Android's volume. You can turn this off in Settings.</p></details>
+      <details><summary><em>I created a session, but it didn't start. Why?</em><svg aria-hidden="true" class="i plus"><use href="#i-plus"/></svg></summary><p>In VibraTuner Settings, open "Background reliability check". Check the "Exact alarms" permission and battery restrictions. Make sure the track is available and the selected speaker is connected.</p></details>
+      <details><summary><em>Is it free? Does the app collect my data?</em><svg aria-hidden="true" class="i plus"><use href="#i-plus"/></svg></summary><p>The app is completely free and collects no data whatsoever. The source code is open.</p></details>
+      <details><summary><em>How do I download sounds from YouTube?</em><svg aria-hidden="true" class="i plus"><use href="#i-plus"/></svg></summary><p>Install the <a href="#plugin">plugin</a> and enable it in VibraTuner Settings under "YouTube downloads (beta)". In "My Collection", tap "+ Add" and choose "Download from YouTube". Paste the video link, tap "Get info", then "Download". Only the audio will be saved to your collection.</p></details>
+      <details><summary><em>Is there an iPhone version?</em><svg aria-hidden="true" class="i plus"><use href="#i-plus"/></svg></summary><p>The app is available on Android only—there is no way to make an iPhone version :(</p></details>
+      <details><summary><em>How do I contact the developer?</em><svg aria-hidden="true" class="i plus"><use href="#i-plus"/></svg></summary><p>Message me on Telegram <a href="https://t.me/VibraTuner?direct" rel="noopener">@VibraTuner</a>. Always happy to receive praise, suggestions, and bug reports.</p></details>
+    </div>
+  </section>
+  <div class="help">
+    <article id="schedule">
+      <h2>Scheduled sessions</h2>
+      <p>For example, schedule a 2-hour session on weekdays. If you set it to start at 10:00, the playlist will play until 12:00.</p>
+      <button type="button" class="try-demo" data-demo-target="schedule"><em>Open in demo</em><svg aria-hidden="true" class="i next"><use href="#i-next"/></svg></button>
+      <a class="return" href="#features">Back to features</a>
+    </article>
+    <article id="bluetooth">
+      <h2>Only with your speaker</h2>
+      <p>Turn this on so the app does not play scheduled sounds while your phone is not connected to the specified Bluetooth device.</p>
+      <button type="button" class="try-demo" data-demo-target="bluetooth"><em>Open in demo</em><svg aria-hidden="true" class="i next"><use href="#i-next"/></svg></button>
+      <a class="return" href="#features">Back to features</a>
+    </article>
+    <article id="repeat">
+      <h2>Loop playback</h2>
+      <p>Pick a track or playlist and set a session duration from 1 minute to 24 hours. If the recording ends earlier, VibraTuner starts it over. In a playlist, after the last track the first one starts again.</p>
+      <button type="button" class="try-demo" data-demo-target="schedule-new"><em>Create session in demo</em><svg aria-hidden="true" class="i next"><use href="#i-next"/></svg></button>
+      <a class="return" href="#features">Back to features</a>
+    </article>
+    <article id="micro">
+      <h2>Microsounds and quiet hours</h2>
+      <p>You won't have to splice recordings with silence. Pick a sound and set how often it can repeat. "Quiet hours" apply to all microsounds at once. Sessions have their own schedule.</p>
+      <button type="button" class="try-demo" data-demo-target="micro"><em>Open in demo</em><svg aria-hidden="true" class="i next"><use href="#i-next"/></svg></button>
+      <a class="return" href="#features">Back to features</a>
+    </article>
+    <article id="playlist">
+      <h2>Built-in catalog and your own sounds</h2>
+      <p>You can put a playlist from the catalog straight into your schedule. If the phone will be without internet, download the collection in advance. Your own recordings can be grouped into a separate playlist.</p>
+      <a href="/en/sounds/"><em>Browse all 34 playlists</em><svg aria-hidden="true" class="i next"><use href="#i-next"/></svg></a>
+      <button type="button" class="try-demo" data-demo-target="collection"><em>Open in demo</em><svg aria-hidden="true" class="i next"><use href="#i-next"/></svg></button>
+      <a class="return" href="#features">Back to features</a>
+    </article>
+    <article id="youtube">
+      <h2>Audio from YouTube <small>beta</small></h2>
+      <p>Paste a video link in "My Collection". You can save the entire audio track, or pick a segment for long videos.</p>
+      <a href="https://github.com/anichivo/VibraTuner/releases/latest/download/VibraTuner-YouTube.apk"><svg aria-hidden="true" class="i down"><use href="#i-down"/></svg><em>Download YouTube plugin</em></a>
+      <button type="button" class="try-demo" data-demo-target="youtube"><em>Open in demo</em><svg aria-hidden="true" class="i next"><use href="#i-next"/></svg></button>
+      <a class="return" href="#features">Back to features</a>
+    </article>
+    <article id="generator">
+      <h2>Sound generator</h2>
+      <p>Listen to the ready-made options and dial in the frequency and tempo for your speaker. You can put a saved sound into your schedule. It will play until the session ends.</p>
+      <button type="button" class="try-demo" data-demo-target="generator"><em>Open in demo</em><svg aria-hidden="true" class="i next"><use href="#i-next"/></svg></button>
+      <a class="return" href="#features">Back to features</a>
+    </article>
+    <article id="equalizer">
+      <h2>Equalizer</h2>
+      <p>In the equalizer, you can cut the highs, boost the bass, and increase the volume. Use the speed slider to speed up or slow down the track.</p>
+      <button type="button" class="try-demo" data-demo-target="equalizer"><em>Open in demo</em><svg aria-hidden="true" class="i next"><use href="#i-next"/></svg></button>
+      <a class="return" href="#features">Back to features</a>
+    </article>
+    <article id="echo">
+      <h2>Echo</h2>
+      <p>Every track is doubled with a slight delay, creating an echo effect. The music becomes more irritating.</p>
+      <button type="button" class="try-demo" data-demo-target="echo"><em>Turn on echo in demo</em><svg aria-hidden="true" class="i next"><use href="#i-next"/></svg></button>
+      <a class="return" href="#features">Back to features</a>
+    </article>
+    <article id="pause">
+      <h2>Intermittent music</h2>
+      <p>The brain gets used to constant music, but not to intermittent music. Every time it starts up is a trigger. This kind of music gives false hope of silence and takes it back a few minutes later. After a scheduled pause, the track resumes from the exact same spot.</p>
+      <button type="button" class="try-demo" data-demo-target="choppy"><em>Open in demo</em><svg aria-hidden="true" class="i next"><use href="#i-next"/></svg></button>
+      <a class="return" href="#features">Back to features</a>
+    </article>
+  </div>
+</main>
+<footer>
+  <div class="wrap bar">
+    <a class="brand" href="#top" translate="no"><img src="/icon.svg" alt="" width="32" height="32">VibraTuner</a>
+    <a href="/en/sounds/"><em>Sound Catalog</em></a>
+    <a href="https://github.com/anichivo/VibraTuner" rel="noopener"><em>Source code</em><svg aria-hidden="true" class="i out"><use href="#i-out"/></svg></a>
+    <a class="top" href="#top"><em>Back to top</em><svg aria-hidden="true" class="i up"><use href="#i-up"/></svg></a>
+  </div>
+</footer>
+<dialog id="demo-dialog" tabindex="-1" aria-labelledby="demo-dialog-title">
+  <div class="demo-toolbar">
+    <span id="demo-dialog-title">Interactive demo</span>
+    <button type="button" aria-label="Close demo"><svg aria-hidden="true" class="i"><use href="#i-close"/></svg></button>
+  </div>
+</dialog>
+<dialog id="modal" tabindex="-1">
+  <form method="dialog"><button aria-label="Close"><svg aria-hidden="true" class="i close"><use href="#i-close"/></svg></button></form>
+  <div class="content"></div>
+</dialog>
+<!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "637b8006285a4803baf3171df75e90e4"}'></script><!-- End Cloudflare Web Analytics -->
+</body>
+</html>

@@ -1,0 +1,101 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 512 512"
+     role="img" aria-labelledby="title description">
+  <title id="title">VibraTuner</title>
+  <desc id="description">Серый вибродинамик прижат к оранжевому потолку жёлтым теннисным мячом на металлической трубе.</desc>
+  <defs>
+    <clipPath id="tile">
+      <rect width="512" height="512" rx="112"/>
+    </clipPath>
+    <radialGradient id="graphite" cx=".5" cy=".28" r=".68">
+      <stop stop-color="#403632"/>
+      <stop offset=".55" stop-color="#212125"/>
+      <stop offset="1" stop-color="#111114"/>
+    </radialGradient>
+    <linearGradient id="orange" x1=".12" y1="0" x2=".95" y2=".38">
+      <stop stop-color="#FF9951"/>
+      <stop offset=".52" stop-color="#FF7837"/>
+      <stop offset="1" stop-color="#E85424"/>
+    </linearGradient>
+    <radialGradient id="contact" cx=".5" cy="1" r=".5">
+      <stop stop-color="#A53013" stop-opacity=".62"/>
+      <stop offset="1" stop-color="#A53013" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="aluminium">
+      <stop stop-color="#BCBEC3"/>
+      <stop offset=".25" stop-color="#F6F5F2"/>
+      <stop offset=".56" stop-color="#DDDEE2"/>
+      <stop offset=".9" stop-color="#A7AAB3"/>
+      <stop offset="1" stop-color="#C8CBD1"/>
+    </linearGradient>
+    <linearGradient id="steel">
+      <stop stop-color="#797C85"/>
+      <stop offset=".24" stop-color="#C4C7CD"/>
+      <stop offset=".46" stop-color="#A4A7AF"/>
+      <stop offset=".9" stop-color="#62656F"/>
+      <stop offset="1" stop-color="#80828D"/>
+    </linearGradient>
+    <linearGradient id="shade" x2="0" y2="1">
+      <stop stop-color="#11111A" stop-opacity=".72"/>
+      <stop offset="1" stop-color="#11111A" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="pulse" x2=".25" y2="1">
+      <stop stop-color="#FFA158"/>
+      <stop offset="1" stop-color="#FF622B"/>
+    </linearGradient>
+    <radialGradient id="felt" cx=".32" cy=".3" r=".74">
+      <stop stop-color="#F9FF70"/>
+      <stop offset=".46" stop-color="#E6FF1C"/>
+      <stop offset=".77" stop-color="#D1F500"/>
+      <stop offset="1" stop-color="#9CC000"/>
+    </radialGradient>
+    <radialGradient id="pressure">
+      <stop stop-color="#414700" stop-opacity=".65"/>
+      <stop offset="1" stop-color="#616700" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="bounce" cy="1">
+      <stop stop-color="#E7FD60" stop-opacity=".58"/>
+      <stop offset="1" stop-color="#E7FD60" stop-opacity="0"/>
+    </radialGradient>
+    <clipPath id="ball">
+      <path d="M224 236H288A88 88 0 0 1 288 400H224A88 88 0 0 1 224 236Z"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#tile)">
+    <rect id="background" y="103" width="512" height="409" fill="url(#graphite)"/>
+    <g id="ceiling">
+      <path fill="url(#orange)" d="M0 0H512V104H0Z"/>
+      <rect x="90" y="48" width="332" height="56" fill="url(#contact)"/>
+    </g>
+
+    <g id="vibration" fill="none" stroke="url(#pulse)" stroke-width="16" stroke-linecap="round">
+      <path d="M126 156Q108 185 126 214 M386 156Q404 185 386 214"/>
+      <path d="M92 136Q62 185 92 234 M420 136Q450 185 420 234"/>
+    </g>
+
+    <g id="speaker">
+      <path fill="url(#steel)" d="M151 109H361V120L303 128Q292 130 292 141V148H220V141Q220 130 209 128L151 120Z"/>
+      <path fill="url(#aluminium)" d="M142 104H370V111Q370 120 361 120H151Q142 120 142 111Z"/>
+      <rect x="168" y="158" width="176" height="78" rx="24" fill="url(#steel)"/>
+      <rect x="194" y="208" width="124" height="28" fill="url(#bounce)"/>
+      <path fill="#1B1C21" d="M168 169H344V192Q344 217 319 217H193Q168 217 168 192Z"/>
+      <path fill="url(#aluminium)" d="M194 138H318Q344 138 344 164V176H211A7 7 0 0 0 211 190H344Q344 211 321 211H194Q168 211 168 185V164Q168 138 194 138Z"/>
+      <path fill="#FFF" fill-opacity=".58" d="M168 165Q168 138 194 138H318Q341 138 344 161Q338 142 318 142H194Q174 142 168 165Z"/>
+    </g>
+
+    <g id="tennis-ball" clip-path="url(#ball)">
+      <circle cx="256" cy="318" r="90" fill="url(#felt)"/>
+      <ellipse cx="256" cy="234" rx="68" ry="27" fill="url(#pressure)"/>
+      <ellipse cx="256" cy="405" rx="66" ry="23" fill="url(#pressure)"/>
+      <path id="seams" d="M234 220C244 280 293 312 353 308 M158 328C218 324 267 356 278 416"
+            fill="none" stroke="#202121" stroke-width="13"/>
+    </g>
+
+    <g id="pipe">
+      <path fill="url(#steel)" d="M214 416H298V512H214Z"/>
+      <path fill="url(#shade)" d="M214 422H298V453H214Z"/>
+      <rect x="200" y="400" width="112" height="24" rx="7" fill="url(#aluminium)"/>
+      <rect x="209" y="-418" width="94" height="18" fill="url(#bounce)" transform="scale(1 -1)"/>
+    </g>
+  </g>
+</svg>
